@@ -275,22 +275,6 @@ if (calculateWinner(squares || squares[i])) {
 }
 ```
 
-**Problem:**  
-The `||` operator is misused. The expression `squares || squares[i]` always evaluates to `squares` (which always exists), so it never checks if the square is occupied.
-
-**Solution:**
-```javascript
-if (calculateWinner(squares) || squares[i]) {
-  return;
-}
-```
-
-**Impact:**  
-⚠️ Medium - Allows overwriting occupied squares
-
-**Status:**  
-🔴 Unresolved
-
 ---
 
 ### 2. No draw detection
@@ -487,9 +471,9 @@ SOFTWARE.
 
 Have questions or issues?
 
-- 📧 **Email**: your-email@example.com
-- 💬 **Issues**: [GitHub Issues](https://github.com/your-username/tic-tac-toe/issues)
-- 💡 **Discussions**: [GitHub Discussions](https://github.com/your-username/tic-tac-toe/discussions)
+- 📧 **Email**: juandavidsantamariag@gmail.com
+- 💬 **Issues**: [GitHub Issues](https://github.com/juanda404/tic-tac-toe/issues)
+- 💡 **Discussions**: [GitHub Discussions](https://github.com/juanda404/tic-tac-toe/discussions)
 
 ---
 
